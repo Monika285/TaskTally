@@ -1,16 +1,41 @@
-# React + Vite
+📊 TaskTally – Smart Task Counter Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TaskTally is a simple yet powerful React-based web application designed to track task progress visually and interactively. Each task comes with its own counter, allowing users to monitor effort, productivity, or repetitions in real time.
 
-Currently, two official plugins are available:
+The app also provides a dynamic chart representation, making it easy to visualize work distribution across tasks at a glance.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
 
-## React Compiler
+➕ Add multiple tasks dynamically
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔼 Increment / 🔽 Decrement task counters (no negative values)
 
-## Expanding the ESLint configuration
+🔄 Reset individual tasks or all tasks at once
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🗑️ Delete tasks completely
+
+📈 Real-time chart visualization of task progress
+
+📊 Automatic total work calculation
+
+🎨 Clean, responsive, and user-friendly UI
+
+🛠️ Tech Stack
+
+React (Vite)
+
+Recharts for data visualization
+
+JavaScript (ES6+)
+
+CSS
+
+🎯 Use Cases
+
+Habit tracking
+
+Productivity monitoring
+
+Daily activity counting
+
+Learning or workout tracking
