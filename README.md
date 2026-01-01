@@ -4,6 +4,8 @@ TaskTally is a simple yet powerful React-based web application designed to track
 
 The app also provides a dynamic chart representation, making it easy to visualize work distribution across tasks at a glance.
 
+
+
 🚀 Features
 
 ➕ Add multiple tasks dynamically
@@ -20,6 +22,8 @@ The app also provides a dynamic chart representation, making it easy to visualiz
 
 🎨 Clean, responsive, and user-friendly UI
 
+
+
 🛠️ Tech Stack
 
 React (Vite)
@@ -29,6 +33,8 @@ Recharts for data visualization
 JavaScript (ES6+)
 
 CSS
+
+
 
 🎯 Use Cases
 
